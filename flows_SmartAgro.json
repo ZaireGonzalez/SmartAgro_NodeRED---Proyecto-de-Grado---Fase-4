@@ -1,0 +1,2054 @@
+[
+    {
+        "id": "6e663565f5d42950",
+        "type": "tab",
+        "label": "Flujo 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "ui1",
+        "type": "ui_group",
+        "name": "Humedad Suelo",
+        "tab": "",
+        "order": 8
+    },
+    {
+        "id": "ui2",
+        "type": "ui_group",
+        "name": "Temperatura",
+        "tab": "",
+        "order": 2
+    },
+    {
+        "id": "ui3",
+        "type": "ui_group",
+        "name": "Humedad Ambiente",
+        "tab": "",
+        "order": 4
+    },
+    {
+        "id": "ui4",
+        "type": "ui_group",
+        "name": "Nivel Agua",
+        "tab": "",
+        "order": 6
+    },
+    {
+        "id": "6f9f0d16c053e58e",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "97ab26d34b136438",
+        "type": "ui_group",
+        "name": "Humedad Suelo",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "722eeb6f058f8bee",
+        "type": "ui_group",
+        "name": "Temperatura",
+        "tab": "",
+        "order": 3,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "4e72eebf6ba1f995",
+        "type": "ui_group",
+        "name": "Humedad Ambiente",
+        "tab": "",
+        "order": 5,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "c72f82d25bd66e14",
+        "type": "ui_group",
+        "name": "Nivel Agua",
+        "tab": "",
+        "order": 7,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "0193d85c6ee513f4",
+        "type": "ui_group",
+        "name": "Conectividad",
+        "tab": "",
+        "order": 9,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "grupo_humedad",
+        "type": "ui_group",
+        "name": "Humedad Suelo",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": 4,
+        "collapse": false
+    },
+    {
+        "id": "grupo_temp",
+        "type": "ui_group",
+        "name": "Temperatura",
+        "tab": "",
+        "order": 7,
+        "disp": true,
+        "width": 4,
+        "collapse": false
+    },
+    {
+        "id": "grupo_humedad_amb",
+        "type": "ui_group",
+        "name": "Humedad Ambiente",
+        "tab": "",
+        "order": 11,
+        "disp": true,
+        "width": 4,
+        "collapse": false
+    },
+    {
+        "id": "grupo_nivel",
+        "type": "ui_group",
+        "name": "Nivel de Agua",
+        "tab": "",
+        "order": 15,
+        "disp": true,
+        "width": 4,
+        "collapse": false
+    },
+    {
+        "id": "grupo_charts",
+        "type": "ui_group",
+        "name": "Gráficas",
+        "tab": "",
+        "order": 19,
+        "disp": true,
+        "width": 12,
+        "collapse": false
+    },
+    {
+        "id": "grupo_alertas",
+        "type": "ui_group",
+        "name": "Alertas",
+        "tab": "",
+        "order": 23,
+        "disp": true,
+        "width": 12,
+        "collapse": false
+    },
+    {
+        "id": "bfcd100b2c29189b",
+        "type": "ui_group",
+        "name": "Humedad Suelo",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": 12,
+        "collapse": false
+    },
+    {
+        "id": "8bd49dd9aa041445",
+        "type": "ui_group",
+        "name": "Temperatura",
+        "tab": "",
+        "order": 8,
+        "disp": true,
+        "width": 12,
+        "collapse": false
+    },
+    {
+        "id": "d2fadd6184cc6697",
+        "type": "ui_group",
+        "name": "Humedad Ambiente",
+        "tab": "",
+        "order": 12,
+        "disp": true,
+        "width": 12,
+        "collapse": false
+    },
+    {
+        "id": "7358548688e5700c",
+        "type": "ui_group",
+        "name": "Nivel de Agua",
+        "tab": "",
+        "order": 16,
+        "disp": true,
+        "width": 12,
+        "collapse": false
+    },
+    {
+        "id": "9803e8fc87daa2ba",
+        "type": "ui_group",
+        "name": "Alertas",
+        "tab": "",
+        "order": 20,
+        "disp": true,
+        "width": 12,
+        "collapse": false
+    },
+    {
+        "id": "66c5d0623dcaa837",
+        "type": "ui_group",
+        "name": "Humedad Suelo",
+        "tab": "",
+        "order": 25
+    },
+    {
+        "id": "bca92eafa98bebc2",
+        "type": "ui_group",
+        "name": "Temperatura",
+        "tab": "",
+        "order": 26
+    },
+    {
+        "id": "0653eba0a5871e65",
+        "type": "ui_group",
+        "name": "Humedad Ambiente",
+        "tab": "",
+        "order": 27
+    },
+    {
+        "id": "d1f3cb1edfb40723",
+        "type": "ui_group",
+        "name": "Nivel Agua",
+        "tab": "",
+        "order": 28
+    },
+    {
+        "id": "b0af719eec302310",
+        "type": "ui_group",
+        "name": "Evolución Sensores",
+        "tab": "",
+        "order": 29
+    },
+    {
+        "id": "be4298bbe3764e7c",
+        "type": "ui_group",
+        "name": "Resumen Diario",
+        "tab": "",
+        "order": 30
+    },
+    {
+        "id": "bb3ebc9cfe49dd08",
+        "type": "ui_group",
+        "name": "Humedad Suelo",
+        "tab": "",
+        "order": 3,
+        "width": 12
+    },
+    {
+        "id": "71160b952be8af01",
+        "type": "ui_group",
+        "name": "Temperatura",
+        "tab": "",
+        "order": 10,
+        "width": 12
+    },
+    {
+        "id": "3229ce0ae6692242",
+        "type": "ui_group",
+        "name": "Humedad Ambiente",
+        "tab": "",
+        "order": 13,
+        "width": 12
+    },
+    {
+        "id": "bc4cf1b9e6b92da2",
+        "type": "ui_group",
+        "name": "Nivel Agua",
+        "tab": "",
+        "order": 17,
+        "width": 12
+    },
+    {
+        "id": "3ac0358f0ea01761",
+        "type": "ui_group",
+        "name": "Evolución Sensores",
+        "tab": "",
+        "order": 21,
+        "width": 24
+    },
+    {
+        "id": "a3571be30bcb5b2d",
+        "type": "ui_group",
+        "name": "Resumen Diario",
+        "tab": "",
+        "order": 24,
+        "width": 24
+    },
+    {
+        "id": "82eb427690efdfde",
+        "type": "ui_group",
+        "name": "Sensores en tiempo real",
+        "tab": "",
+        "order": 4,
+        "width": 24
+    },
+    {
+        "id": "9b74d819b7b39a8d",
+        "type": "ui_group",
+        "name": "Sensores",
+        "tab": "",
+        "order": 5,
+        "width": 24
+    },
+    {
+        "id": "e3679b2b82d0ac8d",
+        "type": "ui_group",
+        "name": "Humedad Suelo",
+        "tab": "",
+        "order": 6,
+        "width": 12
+    },
+    {
+        "id": "5667712e6d8d4304",
+        "type": "ui_group",
+        "name": "Temperatura",
+        "tab": "",
+        "order": 9,
+        "width": 12
+    },
+    {
+        "id": "4f0a72d1ae6c1b26",
+        "type": "ui_group",
+        "name": "Humedad Ambiente",
+        "tab": "",
+        "order": 14,
+        "width": 12
+    },
+    {
+        "id": "2a771e221cec1426",
+        "type": "ui_group",
+        "name": "Nivel Agua",
+        "tab": "",
+        "order": 18,
+        "width": 12
+    },
+    {
+        "id": "7a8d175f912a8e53",
+        "type": "ui_group",
+        "name": "Alertas Generales",
+        "tab": "",
+        "order": 22,
+        "width": 24
+    },
+    {
+        "id": "ui_group_main",
+        "type": "ui_group",
+        "name": "Resumen",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "ui_group_sensors",
+        "type": "ui_group",
+        "name": "Indicadores",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "ui_group_history",
+        "type": "ui_group",
+        "name": "Históricos",
+        "tab": "",
+        "order": 3,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "ui_group_net",
+        "type": "ui_group",
+        "name": "Conectividad",
+        "tab": "",
+        "order": 4,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "ui_group_reports",
+        "type": "ui_group",
+        "name": "Reportes",
+        "tab": "",
+        "order": 5,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "group_overview_001",
+        "type": "ui_group",
+        "name": "Resumen",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "group_sensors_001",
+        "type": "ui_group",
+        "name": "Indicadores",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "group_history_001",
+        "type": "ui_group",
+        "name": "Históricos",
+        "tab": "",
+        "order": 3,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "group_net_001",
+        "type": "ui_group",
+        "name": "Conectividad",
+        "tab": "",
+        "order": 4,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "group_reports_001",
+        "type": "ui_group",
+        "name": "Reportes",
+        "tab": "",
+        "order": 5,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "group_reports_page_001",
+        "type": "ui_group",
+        "name": "Reportes Detallados",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "490b7b3c3418f4b9",
+        "type": "ui_group",
+        "name": "Resumen",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "e4beaf09a98b7a76",
+        "type": "ui_group",
+        "name": "Indicadores (Cards)",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "362ab03b0159838d",
+        "type": "ui_group",
+        "name": "Conectividad (Card)",
+        "tab": "",
+        "order": 3,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "948bda53311e1781",
+        "type": "ui_group",
+        "name": "Histórico - Humedad Suelo",
+        "tab": "",
+        "order": 4,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "bc46352ddb6f77d6",
+        "type": "ui_group",
+        "name": "Histórico - Temperatura",
+        "tab": "",
+        "order": 5,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "3fdf7984ab4ba09b",
+        "type": "ui_group",
+        "name": "Histórico - Humedad Ambiente",
+        "tab": "",
+        "order": 6,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "a4be0846a08b3db4",
+        "type": "ui_group",
+        "name": "Histórico - Nivel Agua",
+        "tab": "",
+        "order": 7,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "0f61a84a3c26f573",
+        "type": "ui_group",
+        "name": "Generador de Reportes",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "4a63fd9ccb0c39eb",
+        "type": "ui_group",
+        "name": "Resumen",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "b6bd7cb47d32eca4",
+        "type": "ui_group",
+        "name": "Indicadores (Cards)",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "827e27849df8fcd6",
+        "type": "ui_group",
+        "name": "Conectividad (Card)",
+        "tab": "",
+        "order": 3,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "0a2df2cee994bc03",
+        "type": "ui_group",
+        "name": "Histórico - Humedad Suelo",
+        "tab": "",
+        "order": 4,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "6e7f394cf368a424",
+        "type": "ui_group",
+        "name": "Histórico - Temperatura",
+        "tab": "",
+        "order": 5,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "cd55c61261c31d86",
+        "type": "ui_group",
+        "name": "Histórico - Humedad Ambiente",
+        "tab": "",
+        "order": 6,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "24b5992edd40459c",
+        "type": "ui_group",
+        "name": "Histórico - Nivel Agua",
+        "tab": "",
+        "order": 7,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "ea849bdd0de3169c",
+        "type": "ui_group",
+        "name": "Generador de Reportes",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "grp_ind_soil",
+        "type": "ui_group",
+        "name": "Humedad Suelo",
+        "tab": "",
+        "order": 1,
+        "width": 6
+    },
+    {
+        "id": "grp_ind_temp",
+        "type": "ui_group",
+        "name": "Temperatura",
+        "tab": "",
+        "order": 2,
+        "width": 6
+    },
+    {
+        "id": "grp_ind_hum",
+        "type": "ui_group",
+        "name": "Humedad Ambiente",
+        "tab": "",
+        "order": 3,
+        "width": 6
+    },
+    {
+        "id": "grp_ind_water",
+        "type": "ui_group",
+        "name": "Nivel Agua",
+        "tab": "",
+        "order": 4,
+        "width": 6
+    },
+    {
+        "id": "grp_net",
+        "type": "ui_group",
+        "name": "Conectividad",
+        "tab": "",
+        "order": 5,
+        "width": 12
+    },
+    {
+        "id": "grp_hist_soil",
+        "type": "ui_group",
+        "name": "Histórico Suelo",
+        "tab": "",
+        "order": 6,
+        "width": 12
+    },
+    {
+        "id": "grp_hist_temp",
+        "type": "ui_group",
+        "name": "Histórico Temperatura",
+        "tab": "",
+        "order": 7,
+        "width": 12
+    },
+    {
+        "id": "grp_hist_hum",
+        "type": "ui_group",
+        "name": "Histórico Humedad Ambiente",
+        "tab": "",
+        "order": 8,
+        "width": 12
+    },
+    {
+        "id": "grp_hist_water",
+        "type": "ui_group",
+        "name": "Histórico Nivel Agua",
+        "tab": "",
+        "order": 9,
+        "width": 12
+    },
+    {
+        "id": "grp_rep_btn",
+        "type": "ui_group",
+        "name": "Acciones",
+        "tab": "",
+        "order": 10,
+        "width": 12
+    },
+    {
+        "id": "grp_rep_table",
+        "type": "ui_group",
+        "name": "Reporte",
+        "tab": "",
+        "order": 11,
+        "width": 12
+    },
+    {
+        "id": "g_suelo",
+        "type": "ui_group",
+        "name": "Suelo",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "g_red",
+        "type": "ui_group",
+        "name": "Conectividad",
+        "tab": "",
+        "order": 5,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "g_report",
+        "type": "ui_group",
+        "name": "Reportes",
+        "tab": "",
+        "order": 6,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "6a0c1b4a51c5e1d1",
+        "type": "ui_group",
+        "name": "Suelo",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "4dbfb969588c7284",
+        "type": "ui_group",
+        "name": "Temperatura",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "d7154a62223b812e",
+        "type": "ui_group",
+        "name": "Humedad Ambiente",
+        "tab": "",
+        "order": 3,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "5bc74ab440d2201c",
+        "type": "ui_group",
+        "name": "Nivel Agua",
+        "tab": "",
+        "order": 4,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "0187d94a6a1b1067",
+        "type": "ui_group",
+        "name": "Conectividad",
+        "tab": "",
+        "order": 5,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "9f5e8acefe6ca4b7",
+        "type": "ui_group",
+        "name": "Reportes",
+        "tab": "",
+        "order": 6,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "a28656823a6bdb01",
+        "type": "ui_group",
+        "name": "Suelo",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "09c75e7f796c8dfc",
+        "type": "ui_group",
+        "name": "Temperatura Ambiente (°C)",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "bebdada5a226a1aa",
+        "type": "ui_group",
+        "name": "Humedad Ambiente (%)",
+        "tab": "",
+        "order": 3,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "ac3d94a252e5be07",
+        "type": "ui_group",
+        "name": "Nivel Agua (%)",
+        "tab": "",
+        "order": 4,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "bbfed28112920d94",
+        "type": "ui_group",
+        "name": "Conectividad",
+        "tab": "",
+        "order": 5,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "fe2a53c7ac76e8a8",
+        "type": "ui_group",
+        "name": "Reportes",
+        "tab": "",
+        "order": 6,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "group_test",
+        "type": "ui_group",
+        "name": "Prueba",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "08b125cc2fd24ee5",
+        "type": "ui_group",
+        "name": "Temperatura",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "ffaff155f6bb7dad",
+        "type": "ui_group",
+        "name": "Humedad Ambiente",
+        "tab": "",
+        "order": 3,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "f9d5e405cfc93742",
+        "type": "ui_group",
+        "name": "Nivel Agua",
+        "tab": "",
+        "order": 4,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "b9b6f1013a067dd0",
+        "type": "ui_group",
+        "name": "Suelo",
+        "tab": "",
+        "order": 1,
+        "width": "12"
+    },
+    {
+        "id": "c622f9b5b929053f",
+        "type": "ui_group",
+        "name": "Conectividad",
+        "tab": "",
+        "order": 2,
+        "width": "12"
+    },
+    {
+        "id": "0187a08d134c8c1c",
+        "type": "ui_group",
+        "name": "Reportes",
+        "tab": "",
+        "order": 3,
+        "width": "12"
+    },
+    {
+        "id": "ce7bd38586ce0f61",
+        "type": "ui_group",
+        "name": "Temperatura",
+        "tab": "",
+        "order": 2,
+        "width": "12"
+    },
+    {
+        "id": "6c9ab0a9836e34ba",
+        "type": "ui_group",
+        "name": "Humedad Ambiente",
+        "tab": "",
+        "order": 3,
+        "width": "12"
+    },
+    {
+        "id": "8040fb1bf0c961b6",
+        "type": "ui_group",
+        "name": "pH Suelo",
+        "tab": "",
+        "order": 4,
+        "width": "12"
+    },
+    {
+        "id": "9b3f9509262eab04",
+        "type": "ui_group",
+        "name": "Luminosidad",
+        "tab": "",
+        "order": 5,
+        "width": "12"
+    },
+    {
+        "id": "ab7ebc37f93befdf",
+        "type": "ui_group",
+        "name": "Lluvia",
+        "tab": "",
+        "order": 6,
+        "width": "12"
+    },
+    {
+        "id": "82e0c654b95f77df",
+        "type": "ui_tab",
+        "name": "Datos Hogar",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "e38f718e55032e8f",
+        "type": "ui_group",
+        "name": "Estado de Riego",
+        "tab": "tab_riego",
+        "order": 1,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "425020e4b97a447e",
+        "type": "ui_tab",
+        "name": "Monitoreo Agrícola",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "6e80f7b975960a38",
+        "type": "ui_group",
+        "name": "Temperatura",
+        "tab": "425020e4b97a447e",
+        "order": 2,
+        "width": "12"
+    },
+    {
+        "id": "d9c1d4ea916918a4",
+        "type": "ui_group",
+        "name": "Humedad Ambiente",
+        "tab": "425020e4b97a447e",
+        "order": 3,
+        "width": "12"
+    },
+    {
+        "id": "1794231075708124",
+        "type": "ui_group",
+        "name": "pH Suelo",
+        "tab": "425020e4b97a447e",
+        "order": 4,
+        "width": "12"
+    },
+    {
+        "id": "63048e514b1cfee4",
+        "type": "ui_group",
+        "name": "Luminosidad",
+        "tab": "425020e4b97a447e",
+        "order": 5,
+        "width": "12"
+    },
+    {
+        "id": "15d2c4e3c8013c72",
+        "type": "ui_group",
+        "name": "Lluvia",
+        "tab": "425020e4b97a447e",
+        "order": 6,
+        "width": "12"
+    },
+    {
+        "id": "becffa484b48c2ce",
+        "type": "inject",
+        "z": "6e663565f5d42950",
+        "name": "Sim Humedad Suelo",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "once": true,
+        "onceDelay": 0.1,
+        "payloadType": "date",
+        "x": 300,
+        "y": 60,
+        "wires": [
+            [
+                "5b4a1bb8e2fda3e4"
+            ]
+        ]
+    },
+    {
+        "id": "5b4a1bb8e2fda3e4",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Gen Suelo",
+        "func": "let v=Math.floor(Math.random()*(80-20)+20);msg.value=v;msg.payload=v;return msg;",
+        "outputs": 1,
+        "x": 480,
+        "y": 60,
+        "wires": [
+            [
+                "81af931c4c609a79",
+                "092105391c25dc91",
+                "a3d232bc9e4bbd5a",
+                "043d1a84f6cf3fae"
+            ]
+        ]
+    },
+    {
+        "id": "81af931c4c609a79",
+        "type": "ui_gauge",
+        "z": "6e663565f5d42950",
+        "group": "g_suelo",
+        "order": 1,
+        "width": 6,
+        "height": 3,
+        "label": "Humedad Suelo (%)",
+        "format": "{{value}}%",
+        "min": 0,
+        "max": 100,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "x": 760,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "092105391c25dc91",
+        "type": "ui_chart",
+        "z": "6e663565f5d42950",
+        "group": "g_suelo",
+        "order": 2,
+        "width": 12,
+        "height": 4,
+        "label": "Histórico Humedad Suelo",
+        "chartType": "line",
+        "xformat": "HH:mm:ss",
+        "removeOlder": "200",
+        "removeOlderUnit": "3600",
+        "outputs": 1,
+        "x": 810,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a3d232bc9e4bbd5a",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Stats Suelo",
+        "func": "let v=msg.value;let c=global.get('s_suelo')||{count:0,sum:0,min:999,max:0};c.count++;c.sum+=v;c.min=Math.min(c.min,v);c.max=Math.max(c.max,v);global.set('s_suelo',c);msg.payload=`Lecturas: ${c.count} | Prom: ${(c.sum/c.count).toFixed(1)}% | Min: ${c.min} | Max: ${c.max}`;return msg;",
+        "outputs": 1,
+        "x": 510,
+        "y": 110,
+        "wires": [
+            [
+                "98ebc14fc832aec5"
+            ]
+        ]
+    },
+    {
+        "id": "98ebc14fc832aec5",
+        "type": "ui_text",
+        "z": "6e663565f5d42950",
+        "group": "g_suelo",
+        "order": 3,
+        "width": 12,
+        "height": 1,
+        "label": "Estadísticas:",
+        "format": "{{msg.payload}}",
+        "x": 770,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "043d1a84f6cf3fae",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Consejo Suelo",
+        "func": "let v=msg.value;let t='';if(v<30)t='Muy seco, regar.';else if(v<40)t='Humedad baja.';else if(v<70)t='Óptimo.';else t='Exceso humedad.';msg.payload=t;return msg;",
+        "outputs": 1,
+        "x": 510,
+        "y": 160,
+        "wires": [
+            [
+                "f27176d3e94195b6"
+            ]
+        ]
+    },
+    {
+        "id": "f27176d3e94195b6",
+        "type": "ui_text",
+        "z": "6e663565f5d42950",
+        "group": "g_suelo",
+        "order": 4,
+        "width": 12,
+        "height": 1,
+        "label": "Consejo:",
+        "format": "{{msg.payload}}",
+        "x": 760,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "a8182f615081483f",
+        "type": "inject",
+        "z": "6e663565f5d42950",
+        "name": "Sim Temperatura",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "once": true,
+        "onceDelay": 0.1,
+        "payloadType": "date",
+        "x": 290,
+        "y": 280,
+        "wires": [
+            [
+                "0a28f7ce4ea8585e"
+            ]
+        ]
+    },
+    {
+        "id": "0a28f7ce4ea8585e",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Gen Temp",
+        "func": "let v=Math.floor(Math.random()*(35-15)+15);msg.value=v;msg.payload=v;return msg;",
+        "outputs": 1,
+        "x": 470,
+        "y": 280,
+        "wires": [
+            [
+                "a112e430530c58d9",
+                "502d3a7d9c64e4fb",
+                "bdf1fc94f8a748c4",
+                "60c49e986d5f8fe7"
+            ]
+        ]
+    },
+    {
+        "id": "a112e430530c58d9",
+        "type": "ui_gauge",
+        "z": "6e663565f5d42950",
+        "group": "6e80f7b975960a38",
+        "order": 1,
+        "width": 6,
+        "height": 3,
+        "label": "Temperatura (°C)",
+        "format": "{{value}}°C",
+        "min": 0,
+        "max": 50,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "x": 780,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "502d3a7d9c64e4fb",
+        "type": "ui_chart",
+        "z": "6e663565f5d42950",
+        "group": "6e80f7b975960a38",
+        "order": 2,
+        "width": 12,
+        "height": 4,
+        "label": "Histórico Temp",
+        "chartType": "line",
+        "removeOlder": "200",
+        "removeOlderUnit": "3600",
+        "outputs": 1,
+        "x": 800,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "bdf1fc94f8a748c4",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Stats Temp",
+        "func": "let v=msg.value;let c=global.get('s_temp')||{count:0,sum:0,min:999,max:0};c.count++;c.sum+=v;c.min=Math.min(c.min,v);c.max=Math.max(c.max,v);global.set('s_temp',c);msg.payload=`Lecturas: ${c.count} | Prom: ${(c.sum/c.count).toFixed(1)}°C | Min: ${c.min} | Max: ${c.max}`;return msg;",
+        "outputs": 1,
+        "x": 490,
+        "y": 340,
+        "wires": [
+            [
+                "78dad68a3ccd45e8"
+            ]
+        ]
+    },
+    {
+        "id": "78dad68a3ccd45e8",
+        "type": "ui_text",
+        "z": "6e663565f5d42950",
+        "group": "6e80f7b975960a38",
+        "order": 3,
+        "width": 12,
+        "height": 1,
+        "label": "Estadísticas:",
+        "format": "{{msg.payload}}",
+        "x": 790,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "60c49e986d5f8fe7",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Consejo Temp",
+        "func": "let v=msg.value;let t='';if(v<20)t='Frío, riesgo.';else if(v<28)t='Óptimo.';else if(v<32)t='Calor elevado.';else t='Muy alto, peligro.';msg.payload=t;return msg;",
+        "outputs": 1,
+        "x": 500,
+        "y": 380,
+        "wires": [
+            [
+                "725ec176258d61db"
+            ]
+        ]
+    },
+    {
+        "id": "725ec176258d61db",
+        "type": "ui_text",
+        "z": "6e663565f5d42950",
+        "group": "6e80f7b975960a38",
+        "order": 4,
+        "width": 12,
+        "height": 1,
+        "label": "Consejo:",
+        "format": "{{msg.payload}}",
+        "x": 780,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "ec5b23fb9f10b867",
+        "type": "inject",
+        "z": "6e663565f5d42950",
+        "name": "Sim Hum Ambiente",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "once": true,
+        "onceDelay": 0.1,
+        "payloadType": "date",
+        "x": 300,
+        "y": 500,
+        "wires": [
+            [
+                "a04e0d99d544c55a"
+            ]
+        ]
+    },
+    {
+        "id": "a04e0d99d544c55a",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Gen HumAmb",
+        "func": "let v=Math.floor(Math.random()*(90-40)+40);msg.value=v;msg.payload=v;return msg;",
+        "outputs": 1,
+        "x": 470,
+        "y": 500,
+        "wires": [
+            [
+                "800f2410d21979dc",
+                "93c79a6311fd78f6",
+                "56f61127e9d6fd90",
+                "ed24d8c2143a51e4"
+            ]
+        ]
+    },
+    {
+        "id": "800f2410d21979dc",
+        "type": "ui_gauge",
+        "z": "6e663565f5d42950",
+        "group": "d9c1d4ea916918a4",
+        "order": 1,
+        "width": 6,
+        "height": 3,
+        "label": "Humedad Ambiente (%)",
+        "format": "{{value}}%",
+        "min": 0,
+        "max": 100,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "x": 740,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "93c79a6311fd78f6",
+        "type": "ui_chart",
+        "z": "6e663565f5d42950",
+        "group": "d9c1d4ea916918a4",
+        "order": 2,
+        "width": 12,
+        "height": 4,
+        "label": "Histórico Hum Ambiente",
+        "chartType": "line",
+        "removeOlder": "200",
+        "removeOlderUnit": "3600",
+        "outputs": 1,
+        "x": 790,
+        "y": 530,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "56f61127e9d6fd90",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Stats HumAmb",
+        "func": "let v=msg.value;let c=global.get('s_humamb')||{count:0,sum:0,min:999,max:0};c.count++;c.sum+=v;c.min=Math.min(c.min,v);c.max=Math.max(c.max,v);global.set('s_humamb',c);msg.payload=`Lecturas: ${c.count} | Prom: ${(c.sum/c.count).toFixed(1)}% | Min: ${c.min} | Max: ${c.max}`;return msg;",
+        "outputs": 1,
+        "x": 500,
+        "y": 560,
+        "wires": [
+            [
+                "04cce9158c416a13"
+            ]
+        ]
+    },
+    {
+        "id": "04cce9158c416a13",
+        "type": "ui_text",
+        "z": "6e663565f5d42950",
+        "group": "d9c1d4ea916918a4",
+        "order": 3,
+        "width": 12,
+        "height": 1,
+        "label": "Estadísticas:",
+        "format": "{{msg.payload}}",
+        "x": 750,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "ed24d8c2143a51e4",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Consejo HumAmb",
+        "func": "let v=msg.value;let t='';if(v<50)t='Ambiente seco.';else if(v<70)t='Óptimo.';else t='Muy húmedo.';msg.payload=t;return msg;",
+        "outputs": 1,
+        "x": 510,
+        "y": 620,
+        "wires": [
+            [
+                "a7999d38d5f1d0df"
+            ]
+        ]
+    },
+    {
+        "id": "a7999d38d5f1d0df",
+        "type": "ui_text",
+        "z": "6e663565f5d42950",
+        "group": "d9c1d4ea916918a4",
+        "order": 4,
+        "width": 12,
+        "height": 1,
+        "label": "Consejo:",
+        "format": "{{msg.payload}}",
+        "x": 740,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "42e03356f744f27b",
+        "type": "inject",
+        "z": "6e663565f5d42950",
+        "name": "Sim pH",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "once": true,
+        "onceDelay": 0.1,
+        "payloadType": "date",
+        "x": 1040,
+        "y": 500,
+        "wires": [
+            [
+                "5c996237ea5a569d"
+            ]
+        ]
+    },
+    {
+        "id": "5c996237ea5a569d",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Gen pH",
+        "func": "let v=(Math.random()*(8-4.5)+4.5).toFixed(2);msg.value=Number(v);msg.payload=msg.value;return msg;",
+        "outputs": 1,
+        "x": 1210,
+        "y": 500,
+        "wires": [
+            [
+                "9cb33ea709bb2593",
+                "2f63f09b373d8954",
+                "fd8770d5f5a2935c",
+                "e197526637f9bccf"
+            ]
+        ]
+    },
+    {
+        "id": "9cb33ea709bb2593",
+        "type": "ui_gauge",
+        "z": "6e663565f5d42950",
+        "group": "1794231075708124",
+        "order": 1,
+        "width": 6,
+        "height": 3,
+        "label": "pH Suelo",
+        "format": "{{value}}",
+        "min": 4,
+        "max": 9,
+        "colors": [
+            "#ff9900",
+            "#00b500",
+            "#ff0000"
+        ],
+        "x": 1540,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "2f63f09b373d8954",
+        "type": "ui_chart",
+        "z": "6e663565f5d42950",
+        "group": "1794231075708124",
+        "order": 2,
+        "width": 12,
+        "height": 4,
+        "label": "Histórico pH",
+        "chartType": "line",
+        "removeOlder": "200",
+        "removeOlderUnit": "3600",
+        "outputs": 1,
+        "x": 1550,
+        "y": 520,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "fd8770d5f5a2935c",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Stats pH",
+        "func": "let v=msg.value;let c=global.get('s_ph')||{count:0,sum:0,min:99,max:0};c.count++;c.sum+=v;c.min=Math.min(c.min,v);c.max=Math.max(c.max,v);global.set('s_ph',c);msg.payload=`Lecturas: ${c.count} | Prom: ${(c.sum/c.count).toFixed(2)} | Min: ${c.min} | Max: ${c.max}`;return msg;",
+        "outputs": 1,
+        "x": 1220,
+        "y": 540,
+        "wires": [
+            [
+                "217a0b7859e6ca5d"
+            ]
+        ]
+    },
+    {
+        "id": "217a0b7859e6ca5d",
+        "type": "ui_text",
+        "z": "6e663565f5d42950",
+        "group": "1794231075708124",
+        "order": 3,
+        "width": 12,
+        "height": 1,
+        "label": "Estadísticas:",
+        "format": "{{msg.payload}}",
+        "x": 1550,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "e197526637f9bccf",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Consejo pH",
+        "func": "let v=msg.value;let t='';if(v<5.5)t='Muy ácido.';else if(v<7)t='Óptimo.';else t='Alcalino.';msg.payload=t;return msg;",
+        "outputs": 1,
+        "x": 1230,
+        "y": 580,
+        "wires": [
+            [
+                "26f6290b636e1473"
+            ]
+        ]
+    },
+    {
+        "id": "26f6290b636e1473",
+        "type": "ui_text",
+        "z": "6e663565f5d42950",
+        "group": "1794231075708124",
+        "order": 4,
+        "width": 12,
+        "height": 1,
+        "label": "Consejo:",
+        "format": "{{msg.payload}}",
+        "x": 1540,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "74d087cc35b6ed6c",
+        "type": "inject",
+        "z": "6e663565f5d42950",
+        "name": "Sim Luz",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "once": true,
+        "onceDelay": 0.1,
+        "payloadType": "date",
+        "x": 1050,
+        "y": 290,
+        "wires": [
+            [
+                "8ca6988ba849f78d"
+            ]
+        ]
+    },
+    {
+        "id": "8ca6988ba849f78d",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Gen Luz",
+        "func": "let v=Math.floor(Math.random()*101);msg.value=v;msg.payload=v;return msg;",
+        "outputs": 1,
+        "x": 1220,
+        "y": 280,
+        "wires": [
+            [
+                "582670ef24bfe1a4",
+                "eca867c309c13899",
+                "5012cc19595526aa",
+                "33eed697543ff5f2"
+            ]
+        ]
+    },
+    {
+        "id": "582670ef24bfe1a4",
+        "type": "ui_gauge",
+        "z": "6e663565f5d42950",
+        "group": "63048e514b1cfee4",
+        "order": 1,
+        "width": 6,
+        "height": 3,
+        "label": "Luminosidad (%)",
+        "format": "{{value}}%",
+        "min": 0,
+        "max": 100,
+        "colors": [
+            "#333333",
+            "#ffff00",
+            "#ffffff"
+        ],
+        "x": 1540,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "eca867c309c13899",
+        "type": "ui_chart",
+        "z": "6e663565f5d42950",
+        "group": "63048e514b1cfee4",
+        "order": 2,
+        "width": 12,
+        "height": 4,
+        "label": "Histórico Luz",
+        "chartType": "line",
+        "removeOlder": "200",
+        "removeOlderUnit": "3600",
+        "outputs": 1,
+        "x": 1550,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5012cc19595526aa",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Stats Luz",
+        "func": "let v=msg.value;let c=global.get('s_luz')||{count:0,sum:0,min:999,max:0};c.count++;c.sum+=v;c.min=Math.min(c.min,v);c.max=Math.max(c.max,v);global.set('s_luz',c);msg.payload=`Lecturas: ${c.count} | Prom: ${(c.sum/c.count).toFixed(1)}% | Min: ${c.min} | Max: ${c.max}`;return msg;",
+        "outputs": 1,
+        "x": 1220,
+        "y": 320,
+        "wires": [
+            [
+                "1cdbd3bb4e362346"
+            ]
+        ]
+    },
+    {
+        "id": "1cdbd3bb4e362346",
+        "type": "ui_text",
+        "z": "6e663565f5d42950",
+        "group": "63048e514b1cfee4",
+        "order": 3,
+        "width": 12,
+        "height": 1,
+        "label": "Estadísticas:",
+        "format": "{{msg.payload}}",
+        "x": 1550,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "33eed697543ff5f2",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Consejo Luz",
+        "func": "let v=msg.value;let t='';if(v<25)t='Muy poca luz.';else if(v<70)t='Luz adecuada.';else t='Exceso de luz.';msg.payload=t;return msg;",
+        "outputs": 1,
+        "x": 1230,
+        "y": 360,
+        "wires": [
+            [
+                "268cb541cebf8938"
+            ]
+        ]
+    },
+    {
+        "id": "268cb541cebf8938",
+        "type": "ui_text",
+        "z": "6e663565f5d42950",
+        "group": "63048e514b1cfee4",
+        "order": 4,
+        "width": 12,
+        "height": 1,
+        "label": "Consejo:",
+        "format": "{{msg.payload}}",
+        "x": 1540,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "1ed53b4a575a181d",
+        "type": "inject",
+        "z": "6e663565f5d42950",
+        "name": "Sim Lluvia",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "once": true,
+        "onceDelay": 0.1,
+        "payloadType": "date",
+        "x": 1050,
+        "y": 40,
+        "wires": [
+            [
+                "623c3a2ae777c338"
+            ]
+        ]
+    },
+    {
+        "id": "623c3a2ae777c338",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Gen Lluvia",
+        "func": "let v=Math.floor(Math.random()*21);msg.value=v;msg.payload=v;return msg;",
+        "outputs": 1,
+        "x": 1220,
+        "y": 40,
+        "wires": [
+            [
+                "8627696ef0f5e5e0",
+                "98a02d9f06458841",
+                "5b6a9446f276be2b",
+                "389def99baed1dba"
+            ]
+        ]
+    },
+    {
+        "id": "8627696ef0f5e5e0",
+        "type": "ui_gauge",
+        "z": "6e663565f5d42950",
+        "group": "15d2c4e3c8013c72",
+        "order": 1,
+        "width": 6,
+        "height": 3,
+        "label": "Lluvia (mm)",
+        "format": "{{value}} mm",
+        "min": 0,
+        "max": 20,
+        "colors": [
+            "#444",
+            "#00b5ff",
+            "#0044aa"
+        ],
+        "x": 1540,
+        "y": 20,
+        "wires": []
+    },
+    {
+        "id": "98a02d9f06458841",
+        "type": "ui_chart",
+        "z": "6e663565f5d42950",
+        "group": "15d2c4e3c8013c72",
+        "order": 2,
+        "width": 12,
+        "height": 4,
+        "label": "Histórico Lluvia",
+        "chartType": "line",
+        "removeOlder": "200",
+        "removeOlderUnit": "3600",
+        "outputs": 1,
+        "x": 1560,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5b6a9446f276be2b",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Stats Lluvia",
+        "func": "let v=msg.value;let c=global.get('s_lluvia')||{count:0,sum:0,min:999,max:0};c.count++;c.sum+=v;c.min=Math.min(c.min,v);c.max=Math.max(c.max,v);global.set('s_lluvia',c);msg.payload=`Lecturas: ${c.count} | Prom: ${(c.sum/c.count).toFixed(1)} mm | Min: ${c.min} | Max: ${c.max}`;return msg;",
+        "outputs": 1,
+        "x": 1230,
+        "y": 80,
+        "wires": [
+            [
+                "0230ea19cabb311d"
+            ]
+        ]
+    },
+    {
+        "id": "0230ea19cabb311d",
+        "type": "ui_text",
+        "z": "6e663565f5d42950",
+        "group": "15d2c4e3c8013c72",
+        "order": 3,
+        "width": 12,
+        "height": 1,
+        "label": "Estadísticas:",
+        "format": "{{msg.payload}}",
+        "x": 1550,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "389def99baed1dba",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Consejo Lluvia",
+        "func": "let v=msg.value;let t='';if(v==0)t='No hay lluvia.';else if(v<10)t='Lluvia ligera.';else t='Lluvia intensa.';msg.payload=t;return msg;",
+        "outputs": 1,
+        "x": 1240,
+        "y": 120,
+        "wires": [
+            [
+                "b28a769391aa9933"
+            ]
+        ]
+    },
+    {
+        "id": "b28a769391aa9933",
+        "type": "ui_text",
+        "z": "6e663565f5d42950",
+        "group": "15d2c4e3c8013c72",
+        "order": 4,
+        "width": 12,
+        "height": 1,
+        "label": "Consejo:",
+        "format": "{{msg.payload}}",
+        "x": 1540,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "9a2d80a77f37bf16",
+        "type": "inject",
+        "z": "6e663565f5d42950",
+        "name": "Sim Red",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "once": true,
+        "onceDelay": 0.1,
+        "payloadType": "date",
+        "x": 1040,
+        "y": 660,
+        "wires": [
+            [
+                "dbea027f50a39b86"
+            ]
+        ]
+    },
+    {
+        "id": "dbea027f50a39b86",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Gen Red",
+        "func": "msg.payload={wifi:Math.random()>0.2,gprs:Math.random()>0.5,eth:true};return msg;",
+        "outputs": 1,
+        "x": 1240,
+        "y": 660,
+        "wires": [
+            [
+                "5047dfb5df43a76e"
+            ]
+        ]
+    },
+    {
+        "id": "5047dfb5df43a76e",
+        "type": "ui_text",
+        "z": "6e663565f5d42950",
+        "group": "g_red",
+        "order": 1,
+        "width": 12,
+        "height": 1,
+        "label": "Estado de Red:",
+        "format": "WiFi: {{msg.payload.wifi}} | GPRS: {{msg.payload.gprs}} | ETH: {{msg.payload.eth}}",
+        "x": 1520,
+        "y": 660,
+        "wires": []
+    },
+    {
+        "id": "ac90ae905d4418d9",
+        "type": "ui_button",
+        "z": "6e663565f5d42950",
+        "group": "g_report",
+        "order": 1,
+        "width": 6,
+        "height": 1,
+        "label": "GENERAR REPORTE",
+        "payload": "go",
+        "payloadType": "str",
+        "x": 290,
+        "y": 680,
+        "wires": [
+            [
+                "d7032a81d706675b"
+            ]
+        ]
+    },
+    {
+        "id": "d7032a81d706675b",
+        "type": "function",
+        "z": "6e663565f5d42950",
+        "name": "Gen Reporte",
+        "func": "let a=global.get('s_suelo');let b=global.get('s_temp');let c=global.get('s_humamb');let d=global.get('s_ph');let e=global.get('s_luz');let f=global.get('s_lluvia');msg.payload=`REPORTE AGRICOLA\\nHUMEDAD SUELO: ${(a.sum/a.count).toFixed(1)}%\\nTEMP: ${(b.sum/b.count).toFixed(1)}°C\\nHUM AMB: ${(c.sum/c.count).toFixed(1)}%\\npH: ${(d.sum/d.count).toFixed(2)}\\nLUZ: ${(e.sum/e.count).toFixed(1)}%\\nLLUVIA: ${(f.sum/f.count).toFixed(1)} mm`;return msg;",
+        "outputs": 1,
+        "x": 470,
+        "y": 680,
+        "wires": [
+            [
+                "b2fd42c67237a81d"
+            ]
+        ]
+    },
+    {
+        "id": "b2fd42c67237a81d",
+        "type": "ui_text",
+        "z": "6e663565f5d42950",
+        "group": "g_report",
+        "order": 2,
+        "width": 12,
+        "height": 5,
+        "label": "Reporte Actual:",
+        "format": "{{msg.payload}}",
+        "x": 740,
+        "y": 680,
+        "wires": []
+    },
+    {
+        "id": "2a82666c9e8c0bc0",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
